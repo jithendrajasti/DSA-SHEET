@@ -1,0 +1,2050 @@
+﻿[
+  {
+    "id": 1,
+    "pattern": "Sliding Window",
+    "name": "Max Sum Subarray",
+    "link": "https://leetcode.com/problems/maximum-subarray/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 2,
+    "pattern": "Sliding Window",
+    "name": "Longest Substring No Repeats",
+    "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 3,
+    "pattern": "Sliding Window",
+    "name": "Longest Repeating Char Replace",
+    "link": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 4,
+    "pattern": "Sliding Window",
+    "name": "Permutation in String",
+    "link": "https://leetcode.com/problems/permutation-in-string/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 5,
+    "pattern": "Sliding Window",
+    "name": "Min Window Substring",
+    "link": "https://leetcode.com/problems/minimum-window-substring/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 6,
+    "pattern": "Sliding Window",
+    "name": "Subarray Product < K",
+    "link": "https://leetcode.com/problems/subarray-product-less-than-k/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 7,
+    "pattern": "Two Pointers",
+    "name": "Two Sum (sorted)",
+    "link": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 8,
+    "pattern": "Two Pointers",
+    "name": "Container With Most Water",
+    "link": "https://leetcode.com/problems/container-with-most-water/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 9,
+    "pattern": "Two Pointers",
+    "name": "3Sum",
+    "link": "https://leetcode.com/problems/3sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 10,
+    "pattern": "Two Pointers",
+    "name": "4Sum",
+    "link": "https://leetcode.com/problems/4sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 11,
+    "pattern": "Two Pointers",
+    "name": "Trapping Rain Water",
+    "link": "https://leetcode.com/problems/trapping-rain-water/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 12,
+    "pattern": "Two Pointers",
+    "name": "Remove Duplicates Sorted",
+    "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 13,
+    "pattern": "Prefix Sum",
+    "name": "Subarray Sum Equals K",
+    "link": "https://leetcode.com/problems/subarray-sum-equals-k/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 14,
+    "pattern": "Prefix Sum",
+    "name": "Continuous Subarray Sum",
+    "link": "https://leetcode.com/problems/continuous-subarray-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 15,
+    "pattern": "Prefix Sum",
+    "name": "Find Pivot Index",
+    "link": "https://leetcode.com/problems/find-pivot-index/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 16,
+    "pattern": "Prefix Sum",
+    "name": "Range Sum Query",
+    "link": "https://leetcode.com/problems/range-sum-query-immutable/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 17,
+    "pattern": "Prefix Sum",
+    "name": "Product Except Self",
+    "link": "https://leetcode.com/problems/product-of-array-except-self/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 18,
+    "pattern": "Kadane",
+    "name": "Max Subarray",
+    "link": "https://leetcode.com/problems/maximum-subarray/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 19,
+    "pattern": "Kadane",
+    "name": "Max Circular Subarray",
+    "link": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 20,
+    "pattern": "Kadane",
+    "name": "Buy & Sell Stock",
+    "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 21,
+    "pattern": "Hash Map",
+    "name": "Valid Anagram",
+    "link": "https://leetcode.com/problems/valid-anagram/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 22,
+    "pattern": "Hash Map",
+    "name": "Group Anagrams",
+    "link": "https://leetcode.com/problems/group-anagrams/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 23,
+    "pattern": "Expansion",
+    "name": "Longest Palindromic Substr",
+    "link": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 24,
+    "pattern": "Backtracking",
+    "name": "Palindrome Partitioning",
+    "link": "https://leetcode.com/problems/palindrome-partitioning/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 25,
+    "pattern": "Hash Map",
+    "name": "Isomorphic Strings",
+    "link": "https://leetcode.com/problems/isomorphic-strings/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 26,
+    "pattern": "Sorting",
+    "name": "Merge Intervals",
+    "link": "https://leetcode.com/problems/merge-intervals/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 27,
+    "pattern": "Sorting",
+    "name": "Insert Interval",
+    "link": "https://leetcode.com/problems/insert-interval/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 28,
+    "pattern": "Two Pointers",
+    "name": "Sort Colors",
+    "link": "https://leetcode.com/problems/sort-colors/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 29,
+    "pattern": "Moore Voting",
+    "name": "Majority Element",
+    "link": "https://leetcode.com/problems/majority-element/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 30,
+    "pattern": "QuickSelect",
+    "name": "Kth Largest Element",
+    "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 31,
+    "pattern": "Backtracking",
+    "name": "Subsets",
+    "link": "https://leetcode.com/problems/subsets/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 32,
+    "pattern": "Backtracking",
+    "name": "Subsets II",
+    "link": "https://leetcode.com/problems/subsets-ii/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 33,
+    "pattern": "Backtracking",
+    "name": "Permutations.",
+    "link": "https://leetcode.com/problems/permutations/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 34,
+    "pattern": "Backtracking",
+    "name": "Permutations II",
+    "link": "https://leetcode.com/problems/permutations-ii/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 35,
+    "pattern": "Backtracking",
+    "name": "Combination Sum",
+    "link": "https://leetcode.com/problems/combination-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 36,
+    "pattern": "Backtracking",
+    "name": "Combination Sum II",
+    "link": "https://leetcode.com/problems/combination-sum-ii/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 37,
+    "pattern": "Backtracking",
+    "name": "Palindrome Partitioning",
+    "link": "https://leetcode.com/problems/palindrome-partitioning/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 38,
+    "pattern": "Backtracking",
+    "name": "N-Queens",
+    "link": "https://leetcode.com/problems/n-queens/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 39,
+    "pattern": "Backtracking",
+    "name": "Sudoku Solver",
+    "link": "https://leetcode.com/problems/sudoku-solver/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 40,
+    "pattern": "Backtracking",
+    "name": "Word Search",
+    "link": "https://leetcode.com/problems/word-search/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 41,
+    "pattern": "Backtracking",
+    "name": "Letter Combinations",
+    "link": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 42,
+    "pattern": "Backtracking",
+    "name": "Restore IP Addresses",
+    "link": "https://leetcode.com/problems/restore-ip-addresses/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 43,
+    "pattern": "Backtracking",
+    "name": "Generate Parentheses",
+    "link": "https://leetcode.com/problems/generate-parentheses/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 44,
+    "pattern": "Backtracking",
+    "name": "Rat in a Maze",
+    "link": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 45,
+    "pattern": "Backtracking",
+    "name": "M-Coloring Problem",
+    "link": "https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 46,
+    "pattern": "Math/Backtrack",
+    "name": "K-Permutation",
+    "link": "https://leetcode.com/problems/permutation-sequence/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 47,
+    "pattern": "Recursion",
+    "name": "Partition Equal Subset Sum",
+    "link": "https://leetcode.com/problems/partition-equal-subset-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 48,
+    "pattern": "Backtracking",
+    "name": "Expression Add Operators",
+    "link": "https://leetcode.com/problems/expression-add-operators/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 49,
+    "pattern": "Recursion",
+    "name": "Gray Code",
+    "link": "https://leetcode.com/problems/gray-code/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 50,
+    "pattern": "Backtracking",
+    "name": "Beautiful Arrangement",
+    "link": "https://leetcode.com/problems/beautiful-arrangement/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 51,
+    "pattern": "Iterative",
+    "name": "Reverse Linked List",
+    "link": "https://leetcode.com/problems/reverse-linked-list/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 52,
+    "pattern": "Iterative",
+    "name": "Reverse in K Groups",
+    "link": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 53,
+    "pattern": "Fast/Slow",
+    "name": "Detect Cycle",
+    "link": "https://leetcode.com/problems/linked-list-cycle/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 54,
+    "pattern": "Fast/Slow",
+    "name": "Find Middle",
+    "link": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 55,
+    "pattern": "Two Pointers",
+    "name": "Merge Two Sorted Lists",
+    "link": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 56,
+    "pattern": "Heap",
+    "name": "Merge K Lists",
+    "link": "https://leetcode.com/problems/merge-k-sorted-lists/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 57,
+    "pattern": "Two Pointers",
+    "name": "Remove Nth Node",
+    "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 58,
+    "pattern": "Math",
+    "name": "Add Two Numbers",
+    "link": "https://leetcode.com/problems/add-two-numbers/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 59,
+    "pattern": "Two Pointers",
+    "name": "Intersection of Two Lists",
+    "link": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 60,
+    "pattern": "Two Pointers",
+    "name": "Palindrome Linked List",
+    "link": "https://leetcode.com/problems/palindrome-linked-list/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 61,
+    "pattern": "Merge Sort",
+    "name": "Sort List",
+    "link": "https://leetcode.com/problems/sort-list/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 62,
+    "pattern": "Two Pointers",
+    "name": "Rotate List",
+    "link": "https://leetcode.com/problems/rotate-list/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 63,
+    "pattern": "HashMap",
+    "name": "Copy List Random Pointer",
+    "link": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 64,
+    "pattern": "Two Pointers",
+    "name": "Odd Even List",
+    "link": "https://leetcode.com/problems/odd-even-linked-list/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 65,
+    "pattern": "DLL + Map",
+    "name": "LRU Cache",
+    "link": "https://leetcode.com/problems/lru-cache/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 66,
+    "pattern": "DFS",
+    "name": "Flatten Multilevel DLL",
+    "link": "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 67,
+    "pattern": "Iterative",
+    "name": "Swap Nodes in Pairs",
+    "link": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 68,
+    "pattern": "Two Pointers",
+    "name": "Reorder List",
+    "link": "https://leetcode.com/problems/reorder-list/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 69,
+    "pattern": "Pointer",
+    "name": "Delete Node in O(1)",
+    "link": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 70,
+    "pattern": "Two Pointers",
+    "name": "Remove Duplicates",
+    "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 71,
+    "pattern": "Stack",
+    "name": "Valid Parentheses",
+    "link": "https://leetcode.com/problems/valid-parentheses/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 72,
+    "pattern": "Stack design",
+    "name": "Min Stack",
+    "link": "https://leetcode.com/problems/min-stack/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 73,
+    "pattern": "Monotonic Stack",
+    "name": "Next Greater Element",
+    "link": "https://leetcode.com/problems/next-greater-element-i/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 74,
+    "pattern": "Monotonic Stack",
+    "name": "Next Greater Circular",
+    "link": "https://leetcode.com/problems/next-greater-element-ii/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 75,
+    "pattern": "Monotonic Stack",
+    "name": "Daily Temperatures",
+    "link": "https://leetcode.com/problems/daily-temperatures/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 76,
+    "pattern": "Monotonic Stack",
+    "name": "Largest Rect Histogram",
+    "link": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 77,
+    "pattern": "Monotonic Stack",
+    "name": "Maximal Rectangle",
+    "link": "https://leetcode.com/problems/maximal-rectangle/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 78,
+    "pattern": "Monotonic Queue",
+    "name": "Sliding Window Maximum",
+    "link": "https://leetcode.com/problems/sliding-window-maximum/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 79,
+    "pattern": "Stack",
+    "name": "Evaluate RPN",
+    "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 80,
+    "pattern": "Stack",
+    "name": "Decode String",
+    "link": "https://leetcode.com/problems/decode-string/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 81,
+    "pattern": "Monotonic Stack",
+    "name": "Stock Span",
+    "link": "https://leetcode.com/problems/online-stock-span/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 82,
+    "pattern": "Elimination",
+    "name": "Celebrity Problem",
+    "link": "https://www.geeksforgeeks.org/problems/the-celebrity-problem/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 83,
+    "pattern": "Design",
+    "name": "LRU Cache (Review)",
+    "link": "https://leetcode.com/problems/lru-cache/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 84,
+    "pattern": "Design",
+    "name": "Queue using Stack",
+    "link": "https://leetcode.com/problems/implement-queue-using-stacks/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 85,
+    "pattern": "Design",
+    "name": "Stack using Queue",
+    "link": "https://leetcode.com/problems/implement-stack-using-queues/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 86,
+    "pattern": "Stack",
+    "name": "Asteroid Collision",
+    "link": "https://leetcode.com/problems/asteroid-collision/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 87,
+    "pattern": "Stack",
+    "name": "Simplify Path",
+    "link": "https://leetcode.com/problems/simplify-path/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 88,
+    "pattern": "Greedy Stack",
+    "name": "Remove K Digits",
+    "link": "https://leetcode.com/problems/remove-k-digits/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 89,
+    "pattern": "Monotonic Stack",
+    "name": "Trapping Rain Water (Stack)",
+    "link": "https://leetcode.com/problems/trapping-rain-water/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 90,
+    "pattern": "Monotonic Stack",
+    "name": "Sum Subarray Minimums",
+    "link": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 91,
+    "pattern": "Design",
+    "name": "Online Stock Span",
+    "link": "https://leetcode.com/problems/online-stock-span/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 92,
+    "pattern": "Design",
+    "name": "Circular Queue",
+    "link": "https://leetcode.com/problems/design-circular-queue/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 93,
+    "pattern": "Stack",
+    "name": "Basic Calculator",
+    "link": "https://leetcode.com/problems/basic-calculator/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 94,
+    "pattern": "Practice",
+    "name": "Monotonic Stack Practice",
+    "link": "https://leetcode.com/tag/monotonic-stack/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 95,
+    "pattern": "Recursion",
+    "name": "Queue Reversal",
+    "link": "https://www.geeksforgeeks.org/problems/queue-reversal/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 96,
+    "pattern": "DFS",
+    "name": "Inorder Traversal",
+    "link": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 97,
+    "pattern": "DFS",
+    "name": "Preorder Traversal",
+    "link": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 98,
+    "pattern": "DFS",
+    "name": "Postorder Traversal",
+    "link": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 99,
+    "pattern": "BFS",
+    "name": "Level Order Traversal",
+    "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 100,
+    "pattern": "BFS",
+    "name": "Zigzag Level Order",
+    "link": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 101,
+    "pattern": "DFS",
+    "name": "Maximum Depth",
+    "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 102,
+    "pattern": "DFS",
+    "name": "Diameter of Tree",
+    "link": "https://leetcode.com/problems/diameter-of-binary-tree/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 103,
+    "pattern": "DFS",
+    "name": "Path Sum",
+    "link": "https://leetcode.com/problems/path-sum/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 104,
+    "pattern": "DFS",
+    "name": "Path Sum II",
+    "link": "https://leetcode.com/problems/path-sum-ii/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 105,
+    "pattern": "DFS",
+    "name": "Balanced Binary Tree",
+    "link": "https://leetcode.com/problems/balanced-binary-tree/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 106,
+    "pattern": "Recursion",
+    "name": "LCA of Binary Tree",
+    "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 107,
+    "pattern": "BFS",
+    "name": "Right Side View",
+    "link": "https://leetcode.com/problems/binary-tree-right-side-view/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 108,
+    "pattern": "BFS + Map",
+    "name": "Top View",
+    "link": "https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 109,
+    "pattern": "BFS + Map",
+    "name": "Bottom View",
+    "link": "https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 110,
+    "pattern": "DFS Range",
+    "name": "Validate BST",
+    "link": "https://leetcode.com/problems/validate-binary-search-tree/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 111,
+    "pattern": "Inorder",
+    "name": "Kth Smallest in BST",
+    "link": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 112,
+    "pattern": "BST Property",
+    "name": "Inorder Successor",
+    "link": "https://leetcode.com/problems/inorder-successor-in-bst/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 113,
+    "pattern": "DFS",
+    "name": "Convert BST to DLL",
+    "link": "https://www.geeksforgeeks.org/problems/binary-tree-to-dll/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 114,
+    "pattern": "Recursion",
+    "name": "Build Tree (Pre+In)",
+    "link": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 115,
+    "pattern": "Recursion",
+    "name": "Build Tree (Post+In)",
+    "link": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 116,
+    "pattern": "DFS",
+    "name": "Flatten Binary Tree",
+    "link": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 117,
+    "pattern": "BFS",
+    "name": "Serialize & Deserialize",
+    "link": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 118,
+    "pattern": "Binary Search",
+    "name": "Count Complete Nodes",
+    "link": "https://leetcode.com/problems/count-complete-tree-nodes/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 119,
+    "pattern": "Recursion",
+    "name": "Symmetric Tree",
+    "link": "https://leetcode.com/problems/symmetric-tree/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 120,
+    "pattern": "Recursion",
+    "name": "Same Tree",
+    "link": "https://leetcode.com/problems/same-tree/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 121,
+    "pattern": "Mixed",
+    "name": "Boundary Traversal",
+    "link": "https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 122,
+    "pattern": "BFS + Map",
+    "name": "Vertical Order",
+    "link": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 123,
+    "pattern": "Threaded BT",
+    "name": "Morris Traversal",
+    "link": "https://www.geeksforgeeks.org/problems/inorder-traversal-iterative/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 124,
+    "pattern": "Graph/DFS",
+    "name": "Burn Tree",
+    "link": "https://www.geeksforgeeks.org/problems/burning-tree/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 125,
+    "pattern": "BFS",
+    "name": "Tree from Level Order",
+    "link": "https://www.geeksforgeeks.org/problems/construct-binary-tree-from-parent-array/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 126,
+    "pattern": "Recursion",
+    "name": "Children Sum Property",
+    "link": "https://www.geeksforgeeks.org/problems/children-sum-parent/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 127,
+    "pattern": "Recursion",
+    "name": "Mirror Tree",
+    "link": "https://www.geeksforgeeks.org/problems/mirror-tree/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 128,
+    "pattern": "Graph/BFS",
+    "name": "Nodes at Distance K",
+    "link": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 129,
+    "pattern": "DFS",
+    "name": "Binary Tree Paths",
+    "link": "https://leetcode.com/problems/binary-tree-paths/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 130,
+    "pattern": "BFS",
+    "name": "Max Width of Tree",
+    "link": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 131,
+    "pattern": "Min Heap",
+    "name": "Kth Largest Element",
+    "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 132,
+    "pattern": "Bucket/Heap",
+    "name": "Top K Frequent",
+    "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 133,
+    "pattern": "Max Heap",
+    "name": "K Closest Points",
+    "link": "https://leetcode.com/problems/k-closest-points-to-origin/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 134,
+    "pattern": "Min Heap",
+    "name": "Merge K Sorted Lists",
+    "link": "https://leetcode.com/problems/merge-k-sorted-lists/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 135,
+    "pattern": "Two Heaps",
+    "name": "Find Median from Stream",
+    "link": "https://leetcode.com/problems/find-median-from-data-stream/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 136,
+    "pattern": "Greedy/Heap",
+    "name": "Task Scheduler",
+    "link": "https://leetcode.com/problems/task-scheduler/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 137,
+    "pattern": "Max Heap",
+    "name": "Reorganize String",
+    "link": "https://leetcode.com/problems/reorganize-string/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 138,
+    "pattern": "Min Heap",
+    "name": "Connect Ropes",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 139,
+    "pattern": "Binary Search",
+    "name": "Kth Smallest in Matrix",
+    "link": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 140,
+    "pattern": "Min Heap",
+    "name": "Sort Nearly Sorted Array",
+    "link": "https://www.geeksforgeeks.org/problems/nearly-sorted-1587115620/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 141,
+    "pattern": "Two Heaps",
+    "name": "Sliding Window Median",
+    "link": "https://leetcode.com/problems/sliding-window-median/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 142,
+    "pattern": "Max Heap",
+    "name": "Last Stone Weight",
+    "link": "https://leetcode.com/problems/last-stone-weight/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 143,
+    "pattern": "Min Heap",
+    "name": "Furthest Building",
+    "link": "https://leetcode.com/problems/furthest-building-you-can-reach/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 144,
+    "pattern": "Two Heaps",
+    "name": "IPO",
+    "link": "https://leetcode.com/problems/ipo/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 145,
+    "pattern": "Min Heap",
+    "name": "Min Cost Connect Sticks",
+    "link": "https://leetcode.com/problems/minimum-cost-to-connect-sticks/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 146,
+    "pattern": "Basic",
+    "name": "Binary Search",
+    "link": "https://leetcode.com/problems/binary-search/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 147,
+    "pattern": "Bound Check",
+    "name": "First & Last Position",
+    "link": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 148,
+    "pattern": "Pivot",
+    "name": "Search in Rotated Array",
+    "link": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 149,
+    "pattern": "Pivot",
+    "name": "Find Min in Rotated",
+    "link": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 150,
+    "pattern": "Lower Bound",
+    "name": "Search Insert Position",
+    "link": "https://leetcode.com/problems/search-insert-position/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 151,
+    "pattern": "Answer Space",
+    "name": "Square Root",
+    "link": "https://leetcode.com/problems/sqrtx/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 152,
+    "pattern": "Answer Space",
+    "name": "Koko Eating Bananas",
+    "link": "https://leetcode.com/problems/koko-eating-bananas/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 153,
+    "pattern": "Answer Space",
+    "name": "Capacity to Ship",
+    "link": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 154,
+    "pattern": "Min(Max)",
+    "name": "Allocate Pages",
+    "link": "https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 155,
+    "pattern": "Partition",
+    "name": "Median Two Sorted Arrays",
+    "link": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 156,
+    "pattern": "Min(Max)",
+    "name": "Aggressive Cows",
+    "link": "https://www.spoj.com/problems/AGGRCOW/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 157,
+    "pattern": "Min(Max)",
+    "name": "Painter's Partition",
+    "link": "https://www.geeksforgeeks.org/problems/the-painters-partition-problem1535/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 158,
+    "pattern": "Binary Search",
+    "name": "Find Peak Element",
+    "link": "https://leetcode.com/problems/find-peak-element/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 159,
+    "pattern": "XOR/BS",
+    "name": "Single Element",
+    "link": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 160,
+    "pattern": "Answer Space",
+    "name": "Find Smallest Divisor",
+    "link": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 161,
+    "pattern": "Answer Space",
+    "name": "Magnetic Force",
+    "link": "https://leetcode.com/problems/magnetic-force-between-two-balls/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 162,
+    "pattern": "Answer Space",
+    "name": "Min Days Bouquets",
+    "link": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 163,
+    "pattern": "2D BS",
+    "name": "Search in Matrix",
+    "link": "https://leetcode.com/problems/search-a-2d-matrix/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 164,
+    "pattern": "Min(Max)",
+    "name": "Split Array Largest Sum",
+    "link": "https://leetcode.com/problems/split-array-largest-sum/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 165,
+    "pattern": "Answer Space",
+    "name": "Find Kth Number",
+    "link": "https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 166,
+    "pattern": "Answer Space",
+    "name": "Nth Root",
+    "link": "https://www.geeksforgeeks.org/problems/find-nth-root-of-m5843/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 167,
+    "pattern": "Intervals",
+    "name": "Activity Selection",
+    "link": "https://www.geeksforgeeks.org/problems/activity-selection-1587115620/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 168,
+    "pattern": "Max Reach",
+    "name": "Jump Game",
+    "link": "https://leetcode.com/problems/jump-game/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 169,
+    "pattern": "Prefix Sum",
+    "name": "Gas Station",
+    "link": "https://leetcode.com/problems/gas-station/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 170,
+    "pattern": "Two Pass",
+    "name": "Candy",
+    "link": "https://leetcode.com/problems/candy/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 171,
+    "pattern": "Sorting",
+    "name": "Minimum Platforms",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 172,
+    "pattern": "Sorting Ratio",
+    "name": "Fractional Knapsack",
+    "link": "https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 173,
+    "pattern": "Sorting",
+    "name": "Job Sequencing",
+    "link": "https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 174,
+    "pattern": "Intervals",
+    "name": "Minimum Arrows",
+    "link": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 175,
+    "pattern": "Hashing",
+    "name": "Partition Labels",
+    "link": "https://leetcode.com/problems/partition-labels/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 176,
+    "pattern": "Sorting",
+    "name": "Non-overlapping Intervals",
+    "link": "https://leetcode.com/problems/non-overlapping-intervals/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 177,
+    "pattern": "Simulation",
+    "name": "Lemonade Change",
+    "link": "https://leetcode.com/problems/lemonade-change/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 178,
+    "pattern": "Diff Array",
+    "name": "Car Pooling",
+    "link": "https://leetcode.com/problems/car-pooling/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 179,
+    "pattern": "Map/Heap",
+    "name": "Hand of Straights",
+    "link": "https://leetcode.com/problems/hand-of-straights/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 180,
+    "pattern": "Two Pointers",
+    "name": "Boats to Save People",
+    "link": "https://leetcode.com/problems/boats-to-save-people/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 181,
+    "pattern": "Sorting",
+    "name": "Remove Covered Intervals",
+    "link": "https://leetcode.com/problems/remove-covered-intervals/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 182,
+    "pattern": "1D DP",
+    "name": "Climbing Stairs",
+    "link": "https://leetcode.com/problems/climbing-stairs/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 183,
+    "pattern": "1D DP",
+    "name": "House Robber",
+    "link": "https://leetcode.com/problems/house-robber/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 184,
+    "pattern": "1D DP",
+    "name": "House Robber II",
+    "link": "https://leetcode.com/problems/house-robber-ii/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 185,
+    "pattern": "Unbounded KP",
+    "name": "Coin Change",
+    "link": "https://leetcode.com/problems/coin-change/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 186,
+    "pattern": "Knapsack",
+    "name": "0/1 Knapsack",
+    "link": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 187,
+    "pattern": "Knapsack",
+    "name": "Unbounded Knapsack",
+    "link": "https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 188,
+    "pattern": "Knapsack",
+    "name": "Subset Sum",
+    "link": "https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 189,
+    "pattern": "Knapsack",
+    "name": "Partition Equal Subset",
+    "link": "https://leetcode.com/problems/partition-equal-subset-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 190,
+    "pattern": "Longest Seq",
+    "name": "LIS",
+    "link": "https://leetcode.com/problems/longest-increasing-subsequence/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 191,
+    "pattern": "LCS",
+    "name": "Longest Common Subseq",
+    "link": "https://leetcode.com/problems/longest-common-subsequence/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 192,
+    "pattern": "LCS",
+    "name": "Edit Distance",
+    "link": "https://leetcode.com/problems/edit-distance/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 193,
+    "pattern": "Gap Method",
+    "name": "Palindromic Substrings",
+    "link": "https://leetcode.com/problems/palindromic-substrings/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 194,
+    "pattern": "1D DP",
+    "name": "Palindrome Partitioning II",
+    "link": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 195,
+    "pattern": "MCM",
+    "name": "Matrix Chain Multiplication",
+    "link": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 196,
+    "pattern": "Grid DP",
+    "name": "Unique Paths",
+    "link": "https://leetcode.com/problems/unique-paths/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 197,
+    "pattern": "Grid DP",
+    "name": "Min Path Sum",
+    "link": "https://leetcode.com/problems/minimum-path-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 198,
+    "pattern": "MCM",
+    "name": "Burst Balloons",
+    "link": "https://leetcode.com/problems/burst-balloons/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 199,
+    "pattern": "Unbounded KP",
+    "name": "Rod Cutting",
+    "link": "https://www.geeksforgeeks.org/problems/rod-cutting0840/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 200,
+    "pattern": "MCM",
+    "name": "Egg Dropping",
+    "link": "https://leetcode.com/problems/super-egg-drop/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 201,
+    "pattern": "1D DP",
+    "name": "Word Break",
+    "link": "https://leetcode.com/problems/word-break/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 202,
+    "pattern": "1D DP",
+    "name": "Decode Ways",
+    "link": "https://leetcode.com/problems/decode-ways/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 203,
+    "pattern": "1D DP",
+    "name": "Max Product Subarray",
+    "link": "https://leetcode.com/problems/maximum-product-subarray/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 204,
+    "pattern": "LCS/Gap",
+    "name": "Count Palindromic Subseq",
+    "link": "https://www.geeksforgeeks.org/problems/count-palindromic-subsequences/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 205,
+    "pattern": "HashMap DP",
+    "name": "Frog Jump",
+    "link": "https://leetcode.com/problems/frog-jump/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 206,
+    "pattern": "DP",
+    "name": "Dice Throw",
+    "link": "https://leetcode.com/problems/number-of-dice-rolls-with-target-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 207,
+    "pattern": "LIS",
+    "name": "Longest Bitonic",
+    "link": "https://www.geeksforgeeks.org/problems/longest-bitonic-subsequence0806/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 208,
+    "pattern": "Knapsack",
+    "name": "Target Sum",
+    "link": "https://leetcode.com/problems/target-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 209,
+    "pattern": "1D DP",
+    "name": "Partition Array Max Sum",
+    "link": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 210,
+    "pattern": "LCS/Grid",
+    "name": "Interleaving Strings",
+    "link": "https://leetcode.com/problems/interleaving-string/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 211,
+    "pattern": "LCS",
+    "name": "Distinct Subsequences",
+    "link": "https://leetcode.com/problems/distinct-subsequences/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 212,
+    "pattern": "LCS",
+    "name": "Shortest Common Superseq",
+    "link": "https://leetcode.com/problems/shortest-common-supersequence/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 213,
+    "pattern": "1D DP",
+    "name": "Min Cost Climbing Stairs",
+    "link": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 214,
+    "pattern": "Grid DP",
+    "name": "Cherry Pickup",
+    "link": "https://leetcode.com/problems/cherry-pickup/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 215,
+    "pattern": "String DP",
+    "name": "Wildcard Matching",
+    "link": "https://leetcode.com/problems/wildcard-matching/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 216,
+    "pattern": "String DP",
+    "name": "Regex Matching",
+    "link": "https://leetcode.com/problems/regular-expression-matching/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 217,
+    "pattern": "Traversal",
+    "name": "BFS Traversal",
+    "link": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 218,
+    "pattern": "Traversal",
+    "name": "DFS Traversal",
+    "link": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 219,
+    "pattern": "DFS/BFS",
+    "name": "Number of Islands",
+    "link": "https://leetcode.com/problems/number-of-islands/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 220,
+    "pattern": "BFS",
+    "name": "Rotten Oranges",
+    "link": "https://leetcode.com/problems/rotting-oranges/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 221,
+    "pattern": "Topo Sort",
+    "name": "Course Schedule",
+    "link": "https://leetcode.com/problems/course-schedule/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 222,
+    "pattern": "Topo Sort",
+    "name": "Course Schedule II",
+    "link": "https://leetcode.com/problems/course-schedule-ii/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 223,
+    "pattern": "DFS/BFS",
+    "name": "Detect Cycle (Undirected)",
+    "link": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 224,
+    "pattern": "DFS",
+    "name": "Detect Cycle (Directed)",
+    "link": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 225,
+    "pattern": "Coloring",
+    "name": "Bipartite Graph",
+    "link": "https://leetcode.com/problems/is-graph-bipartite/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 226,
+    "pattern": "Shortest Path",
+    "name": "Dijkstra Algorithm",
+    "link": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 227,
+    "pattern": "Shortest Path",
+    "name": "Bellman Ford",
+    "link": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 228,
+    "pattern": "Shortest Path",
+    "name": "Floyd Warshall",
+    "link": "https://www.geeksforgeeks.org/problems/floyd-warshall4821/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 229,
+    "pattern": "DFS/Kahn",
+    "name": "Topological Sort",
+    "link": "https://www.geeksforgeeks.org/problems/topological-sort/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 230,
+    "pattern": "BFS",
+    "name": "Word Ladder",
+    "link": "https://leetcode.com/problems/word-ladder/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 231,
+    "pattern": "Prim/Kruskal",
+    "name": "Minimum Spanning Tree",
+    "link": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 232,
+    "pattern": "Union Find",
+    "name": "Disjoint Set",
+    "link": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 233,
+    "pattern": "Union Find",
+    "name": "Accounts Merge",
+    "link": "https://leetcode.com/problems/accounts-merge/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 234,
+    "pattern": "Tarjan's",
+    "name": "Bridges in Graph",
+    "link": "https://leetcode.com/problems/critical-connections-in-a-network/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 235,
+    "pattern": "Tarjan's",
+    "name": "Articulation Points",
+    "link": "https://www.geeksforgeeks.org/problems/articulation-points-1/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 236,
+    "pattern": "Connectivity",
+    "name": "Kosaraju SCC",
+    "link": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 237,
+    "pattern": "Topo Sort",
+    "name": "Alien Dictionary",
+    "link": "https://leetcode.com/problems/alien-dictionary/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 238,
+    "pattern": "Dijkstra",
+    "name": "Network Delay Time",
+    "link": "https://leetcode.com/problems/network-delay-time/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 239,
+    "pattern": "Dijkstra",
+    "name": "Cheapest Flights",
+    "link": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 240,
+    "pattern": "BFS",
+    "name": "Snakes & Ladders",
+    "link": "https://leetcode.com/problems/snakes-and-ladders/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 241,
+    "pattern": "DFS",
+    "name": "Surrounded Regions",
+    "link": "https://leetcode.com/problems/surrounded-regions/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 242,
+    "pattern": "DFS",
+    "name": "Pacific Atlantic",
+    "link": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 243,
+    "pattern": "DFS/BFS",
+    "name": "Clone Graph",
+    "link": "https://leetcode.com/problems/clone-graph/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 244,
+    "pattern": "BFS",
+    "name": "Shortest Path Grid",
+    "link": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 245,
+    "pattern": "Dijkstra",
+    "name": "Minimum Effort Path",
+    "link": "https://leetcode.com/problems/path-with-minimum-effort/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 246,
+    "pattern": "DFS",
+    "name": "Reorder Routes",
+    "link": "https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 247,
+    "pattern": "XOR",
+    "name": "Single Number",
+    "link": "https://leetcode.com/problems/single-number/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 248,
+    "pattern": "Power Set",
+    "name": "Subsets using Bits",
+    "link": "https://leetcode.com/problems/subsets/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 249,
+    "pattern": "Trie",
+    "name": "Maximum XOR Pair",
+    "link": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 250,
+    "pattern": "Trie",
+    "name": "Implement Trie",
+    "link": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 251,
+    "pattern": "Backtrack+Trie",
+    "name": "Word Search II",
+    "link": "https://leetcode.com/problems/word-search-ii/",
+    "difficulty": "Hard",
+    "status": "To-Do"
+  },
+  {
+    "id": 252,
+    "pattern": "Bit Logic",
+    "name": "Power of Two",
+    "link": "https://leetcode.com/problems/power-of-two/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 253,
+    "pattern": "DP/Bits",
+    "name": "Counting Bits",
+    "link": "https://leetcode.com/problems/counting-bits/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 254,
+    "pattern": "XOR",
+    "name": "Hamming Distance",
+    "link": "https://leetcode.com/problems/hamming-distance/",
+    "difficulty": "Easy",
+    "status": "To-Do"
+  },
+  {
+    "id": 255,
+    "pattern": "Bit Logic",
+    "name": "Bitwise AND Range",
+    "link": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  },
+  {
+    "id": 256,
+    "pattern": "Prefix XOR",
+    "name": "XOR Queries",
+    "link": "https://leetcode.com/problems/xor-queries-of-a-subarray/",
+    "difficulty": "Medium",
+    "status": "To-Do"
+  }
+]
